@@ -3,9 +3,9 @@ import json
 import requests
 from json2html import json2html
 
-URL = "https://dev506264.service-now.com"
+URL = "https://service-now.com"
 USER = "admin"
-PASSWORD = "7fnMSpcDD$@1"
+PASSWORD = ""
 
 
 def createIncidents(data, attachment, filepath=None):
